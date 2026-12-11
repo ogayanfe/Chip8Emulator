@@ -1,0 +1,28 @@
+# Visual Studio hidden folders & user-specific settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build & intermediate directories (matches your x64/ and hashed folder)
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+ChipEigh.*/
+
+# C++ compiler & IntelliSense files
+*.VC.db
+*.VC.opendb
+ipch/
+*.pch
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.idb
+*.tlog
+*.log
